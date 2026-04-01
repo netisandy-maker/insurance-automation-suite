@@ -1,0 +1,23 @@
+{
+  "name": "insurance-automation-suite",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright + TypeScript test framework — Insurance domain (Auto, BOP, Special Lines, Commercial Lines)",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netisandy-maker/insurance-automation-suite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/netisandy-maker/insurance-automation-suite/issues"
+  },
+  "homepage": "https://github.com/netisandy-maker/insurance-automation-suite#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.0"
+  }
+}
